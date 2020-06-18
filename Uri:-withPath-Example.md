@@ -1,0 +1,17 @@
+## [Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
+
+### withPath(`$path`)
+
+- ***param*** `string` path `*` *The path to use with the new instance.*
+- ***return*** `static`
+
+Example:
+
+```php
+echo $uri->getPath();
+// Outputs: /post/
+
+$uri = $uri->withPath('/new-path');
+echo $uri->getPath();
+// Outputs: /new-path
+```
