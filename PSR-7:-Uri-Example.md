@@ -2,22 +2,23 @@
 
 ### Uri
 
-- getScheme	
-- getAuthority	
-- getUserInfo	
-- getHost	
-- getPort	
-- getPath	
-- getQuery	
-- getFragment	
-- withScheme	
-- withUserInfo	
-- withHost	
-- withPort	
-- withPath	
-- withQuery	
-- withFragment	
-- __toString
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/Uri:-__construct-Example) 
+- [getScheme](https://github.com/terrylinooo/psr-http/wiki/Uri:-getScheme-Example) 
+- [getAuthority](https://github.com/terrylinooo/psr-http/wiki/Uri:-getAuthority-Example) 
+- [getUserInfo](https://github.com/terrylinooo/psr-http/wiki/Uri:-getUserInfo-Example) 
+- [getHost](https://github.com/terrylinooo/psr-http/wiki/Uri:-getHost-Example) 
+- [getPort](https://github.com/terrylinooo/psr-http/wiki/Uri:-getPort-Example) 
+- [getPath](https://github.com/terrylinooo/psr-http/wiki/Uri:-getPath-Example) 
+- [getQuery](https://github.com/terrylinooo/psr-http/wiki/Uri:-getQuery-Example) 
+- [getFragment](https://github.com/terrylinooo/psr-http/wiki/Uri:-getFragment-Example) 
+- [withScheme](https://github.com/terrylinooo/psr-http/wiki/Uri:-withScheme-Example) 
+- [withUserInfo](https://github.com/terrylinooo/psr-http/wiki/Uri:-withUserInfo-Example) 
+- [withHost](https://github.com/terrylinooo/psr-http/wiki/Uri:-withHost-Example) 
+- [withPort](https://github.com/terrylinooo/psr-http/wiki/Uri:-withPort-Example) 
+- [withPath](https://github.com/terrylinooo/psr-http/wiki/Uri:-withPath-Example) 
+- [withQuery](https://github.com/terrylinooo/psr-http/wiki/Uri:-withQuery-Example) 
+- [withFragment](https://github.com/terrylinooo/psr-http/wiki/Uri:-withFragment-Example) 
+- [__toString](https://github.com/terrylinooo/psr-http/wiki/Uri:-__toString-Example) 
 
 #### __construct
 
