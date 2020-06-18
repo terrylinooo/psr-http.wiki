@@ -2,17 +2,17 @@
 
 ### Message
 
-- getProtocolVersion	
-- withProtocolVersion	
-- getHeaders	
-- hasHeader	
-- getHeader	
-- getHeaderLine	
-- withHeader	
-- withAddedHeader	
-- withoutHeader	
-- getBody	
-- withBody
+- [getProtocolVersion](https://github.com/terrylinooo/psr-http/wiki/Message:-getProtocolVersion-Example)
+- [withProtocolVersion](https://github.com/terrylinooo/psr-http/wiki/Message:-withProtocolVersion-Example)
+- [getHeaders](https://github.com/terrylinooo/psr-http/wiki/Message:-getHeaders-Example)
+- [hasHeader](https://github.com/terrylinooo/psr-http/wiki/Message:-hasHeader-Example)
+- [getHeader](https://github.com/terrylinooo/psr-http/wiki/Message:-getHeader-Example)
+- [getHeaderLine](https://github.com/terrylinooo/psr-http/wiki/Message:-getHeaderLine-Example)
+- [withHeader](https://github.com/terrylinooo/psr-http/wiki/Message:-withHeader-Example)
+- [withAddedHeader](https://github.com/terrylinooo/psr-http/wiki/Message:-withAddedHeader-Example)
+- [withoutHeader](https://github.com/terrylinooo/psr-http/wiki/Message:-withoutHeader-Example)
+- [getBody](https://github.com/terrylinooo/psr-http/wiki/Message:-getBody-Example)
+- [withBody](https://github.com/terrylinooo/psr-http/wiki/Message:-withBody-Example)
 
 #### __construct
 
