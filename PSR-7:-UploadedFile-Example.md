@@ -2,13 +2,13 @@
 
 ### UploadedFile
 
-- *__construct*
-- getStream
-- moveTo	
-- getSize	
-- getError	
-- getClientFilename	
-- getClientMediaType
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-__construct-Example)
+- [getStream](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-getStream-Example)
+- [moveTo](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-moveTo-Example)
+- [getSize](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-getSize-Example)
+- [getError](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-getError-Example)
+- [getClientFilename](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-getClientFilename-Example)
+- [getClientMediaType](https://github.com/terrylinooo/psr-http/wiki/UploadedFile:-getClientMediaType-Example)
 
 #### __construct
 
