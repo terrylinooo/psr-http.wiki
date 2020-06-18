@@ -1,26 +1,12 @@
-## Install
-
-```php
-composer require shieldon/psr-http
-```
-
-Requires at least PHP 7.1 to run.
-
-## Run test
-```bash
-composer install
-composer test
-```
-
 ## Table of Contents
-
+- [Install](https://github.com/terrylinooo/psr-http/wiki/Install-PSR-HTTP-Implementation-from-Composer)
 - **PSR-17**: *HTTP Factories*
-    - [RequestFactory](https://github.com/terrylinooo/psr-http#requestfactory)
-    - [ServerRequestFactory](https://github.com/terrylinooo/psr-http#serverrequestfactory)
-    - [ResponseFactory](https://github.com/terrylinooo/psr-http#responsefactory)
-    - [StreamFactory](https://github.com/terrylinooo/psr-http#streamfactory)
-    - [UploadedFileFactory](https://github.com/terrylinooo/psr-http#uploadedfilefactory)
-    - [UriFactory](https://github.com/terrylinooo/psr-http#urifactory)
+    - [RequestFactory](https://github.com/terrylinooo/psr-http/wiki/RequestFactory-Example)
+    - [ServerRequestFactory](https://github.com/terrylinooo/psr-http/wiki/ServerRequestFactory-Example)
+    - [ResponseFactory](https://github.com/terrylinooo/psr-http/wiki/ResponseFactory-Example)
+    - [StreamFactory](https://github.com/terrylinooo/psr-http/wiki/StreamFactory-Example)
+    - [UploadedFileFactory](https://github.com/terrylinooo/psr-http/wiki/UploadedFileFactory-Example)
+    - [UriFactory](https://github.com/terrylinooo/psr-http/wiki/UriFactory-Example)
 - **PSR-7**: *HTTP Message Interfaces*
     - [Message](https://github.com/terrylinooo/psr-http#message)
     - [Request](https://github.com/terrylinooo/psr-http#request) *(externds Message)*
