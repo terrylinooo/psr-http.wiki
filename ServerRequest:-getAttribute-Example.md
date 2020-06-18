@@ -10,7 +10,7 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 Example: 
 
-This example extends to the previous one.
+This example extends to the [previous one](https://github.com/terrylinooo/psr-http/wiki/ServerRequest:-getAttributes-Example).
 
 ```php
 $ip = $serverRequest->getAttribute('ip_address');
