@@ -1,5 +1,4 @@
 ## Table of Contents
-- [Install](https://github.com/terrylinooo/psr-http/wiki/Install-PSR-HTTP-Implementation-from-Composer)
 - **PSR-17**: *HTTP Factories*
     - [RequestFactory](https://github.com/terrylinooo/psr-http/wiki/PSR-17:-RequestFactory-Example)
     - [ServerRequestFactory](https://github.com/terrylinooo/psr-http/wiki/PSR-17:-ServerRequestFactory-Example)
