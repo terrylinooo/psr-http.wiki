@@ -2,12 +2,13 @@
 
 ### Request
 
-- getRequestTarget	
-- withRequestTarget	
-- getMethod	
-- withMethod	
-- getUri	
-- withUri
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/Request:-__construct-Example)
+- [getRequestTarget](https://github.com/terrylinooo/psr-http/wiki/Request:-getRequestTarget-Example)
+- [withRequestTarget](https://github.com/terrylinooo/psr-http/wiki/Request:-withRequestTarget-Example)
+- [getMethod](https://github.com/terrylinooo/psr-http/wiki/Request:-getMethod-Example)
+- [withMethod](https://github.com/terrylinooo/psr-http/wiki/Request:-withMethod-Example)
+- [getUri](https://github.com/terrylinooo/psr-http/wiki/Request:-getUri-Example)
+- [withUri](https://github.com/terrylinooo/psr-http/wiki/Request:-withUri-Example)
 
 #### __construct(`$method`, `$uri`, `$body`, `$headers`, `$version`)
 
