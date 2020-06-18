@@ -2,7 +2,7 @@
 
 ### ResponseFactory
 
-- createResponse
+- [createResponse](https://github.com/terrylinooo/psr-http/wiki/ResponseFactory:-createResponse-Example)
 
 #### __construct
 
