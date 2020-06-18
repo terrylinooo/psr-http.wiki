@@ -1,0 +1,19 @@
+## StreamFactory
+
+### createStreamFromFile(`$filename`, `$mode`)
+
+- ***param*** `string` filename `*` *The filename or stream URI to use as basis of stream.*
+- ***param*** `string` mode `r` *The mode with which to open the underlying filename/stream.*
+- ***return*** `StreamInterface`
+
+Example:
+
+```php
+$sourceFile = BOOTSTRAP_DIR . '/sample/shieldon_logo.png';
+
+$streamFactory = new StreamFactory();
+$stream = $streamFactory->createStreamFromFile($sourceFile);
+
+echo $stream->getSize();
+// Outputs: 15166
+```
