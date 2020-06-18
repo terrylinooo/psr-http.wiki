@@ -11,7 +11,7 @@
     - [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Example)
     - [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Example) *(externds Message)*
     - [ServerRequest](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-ServerRequest-Example) *(externds Request)*
-    - [Response](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Response-Example)
+    - [Response](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Response-Example) *(externds Message)*
     - [Stream](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Stream-Example)
     - [UploadedFile](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-UploadedFile-Example)
     - [Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
