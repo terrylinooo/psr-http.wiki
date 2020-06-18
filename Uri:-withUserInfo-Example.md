@@ -4,7 +4,6 @@
 
 - ***param*** `string` user `*` *The user name to use for authority.*
 - ***param*** `string|null` password `= null` *The password associated with $user.*
-
 - ***return*** `static`
 
 Example:
