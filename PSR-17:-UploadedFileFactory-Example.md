@@ -2,7 +2,7 @@
 
 ### UploadedFileFactory
 
-- createUploadedFile
+- [createUploadedFile](https://github.com/terrylinooo/psr-http/wiki/UploadedFileFactory:-createUploadedFile-Example)
 
 #### __construct
 
