@@ -1,0 +1,16 @@
+## [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Example)
+
+Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Example).
+
+### withMethod(`$method`)
+
+- ***param*** `string` method `*` *Case-sensitive method.*
+- ***return*** `static`
+
+Example:
+
+```php
+$request = $request->withMethod('POST');
+echo $request->getMethod();
+// Outputs: POST
+```
