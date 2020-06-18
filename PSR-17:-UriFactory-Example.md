@@ -2,8 +2,8 @@
 
 ### UriFactory
 
-- createUri
-- ::fromGlobal  `(Non-PSR)`
+- [createUri](https://github.com/terrylinooo/psr-http/wiki/UriFactory:-createUri-Example)
+- [::fromGlobal](https://github.com/terrylinooo/psr-http/wiki/UriFactory:-fromGlobal-Example)  `(Non-PSR)`
 
 #### __construct
 
