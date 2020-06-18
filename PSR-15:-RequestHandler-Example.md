@@ -2,8 +2,9 @@
 
 ### RequestHandler
 
-- add
-- handle
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/RequestHandler:-__construct-Example)
+- [add](https://github.com/terrylinooo/psr-http/wiki/RequestHandler:-add-Example)
+- [handle](https://github.com/terrylinooo/psr-http/wiki/RequestHandler:-handle-Example)
 
 #### __construct(`$fallbackHandler`)
 
