@@ -1,5 +1,3 @@
-# PHP Standard Recommendation for HTTP
-
 ## Install
 
 ```php
