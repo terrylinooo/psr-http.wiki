@@ -2,9 +2,9 @@
 
 ### StreamFactory
 
-- createStream
-- createStreamFromFile
-- createStreamFromResource
+- [createStream](https://github.com/terrylinooo/psr-http/wiki/StreamFactory:-createStream-Example)
+- [createStreamFromFile](https://github.com/terrylinooo/psr-http/wiki/StreamFactory:-createStreamFromFile-Example)
+- [createStreamFromResource](https://github.com/terrylinooo/psr-http/wiki/StreamFactory:-createStreamFromResource-Example)
 
 #### __construct
 
