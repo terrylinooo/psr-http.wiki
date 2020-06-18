@@ -1,0 +1,17 @@
+## [Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
+
+### withFragment(`$fragment`)
+
+- ***param*** `string` fragment `*` *The fragment to use with the new instance.*
+- ***return*** `static`
+
+Example:
+
+```php
+echo $uri->getFragment();
+// Outputs: yes-i-do
+
+$uri = $uri->withFragment('no-i-cant');
+echo $uri->getFragment();
+// Outputs: no-i-cant
+```
