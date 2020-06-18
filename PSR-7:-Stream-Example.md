@@ -2,21 +2,22 @@
 
 ### Stream
 
-- isWritable
-- isReadable
-- isSeekable
-- close
-- detach
-- getSize
-- tell
-- eof
-- seek
-- rewind
-- write
-- read
-- getContents
-- getMetadata
-- __toString
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/Stream:-__construct-Example)
+- [isWritable](https://github.com/terrylinooo/psr-http/wiki/Stream:-isWritable-Example)
+- [isReadable](https://github.com/terrylinooo/psr-http/wiki/Stream:-isReadable-Example)
+- [isSeekable](https://github.com/terrylinooo/psr-http/wiki/Stream:-isSeekable-Example)
+- [close](https://github.com/terrylinooo/psr-http/wiki/Stream:-close-Example)
+- [detach](https://github.com/terrylinooo/psr-http/wiki/Stream:-detach-Example)
+- [getSize](https://github.com/terrylinooo/psr-http/wiki/Stream:-getSize-Example)
+- [tell](https://github.com/terrylinooo/psr-http/wiki/Stream:-tell-Example)
+- [eof](https://github.com/terrylinooo/psr-http/wiki/Stream:-eof-Example)
+- [seek](https://github.com/terrylinooo/psr-http/wiki/Stream:-seek-Example)
+- [rewind](https://github.com/terrylinooo/psr-http/wiki/Stream:-rewind-Example)
+- [write](https://github.com/terrylinooo/psr-http/wiki/Stream:-write-Example)
+- [read](https://github.com/terrylinooo/psr-http/wiki/Stream:-read-Example)
+- [getContents](https://github.com/terrylinooo/psr-http/wiki/Stream:-getContents-Example)
+- [getMetadata](https://github.com/terrylinooo/psr-http/wiki/Stream:-getMetadata-Example)
+- [__toString](https://github.com/terrylinooo/psr-http/wiki/Stream:-__toString-Example)
 
 #### __construct
 
