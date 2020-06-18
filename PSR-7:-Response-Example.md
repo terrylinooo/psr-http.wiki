@@ -2,9 +2,10 @@
 
 ### Response
 
-- getStatusCode	
-- withStatus		
-- getReasonPhrase
+- [__construct](https://github.com/terrylinooo/psr-http/wiki/Request:-__construct-Example)
+- [getStatusCode](https://github.com/terrylinooo/psr-http/wiki/Request:-getStatusCode-Example)
+- [withStatus](https://github.com/terrylinooo/psr-http/wiki/Request:-withStatus-Example)	
+- [getReasonPhrase](https://github.com/terrylinooo/psr-http/wiki/Request:-getReasonPhrase-Example)
 
 #### __construct
 
