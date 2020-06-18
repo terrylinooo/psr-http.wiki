@@ -2,8 +2,8 @@
 
 ### ServerRequestFactory
 
-- createServerRequest
-- ::fromGlobal `(Non-PSR)`
+- [createServerRequest](https://github.com/terrylinooo/psr-http/wiki/ServerRequestFactory:-createServerRequest-Example)
+- [::fromGlobal](https://github.com/terrylinooo/psr-http/wiki/ServerRequestFactory:-fromGlobal-Example) `(Non-PSR)`
 
 #### __construct
 
