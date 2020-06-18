@@ -16,6 +16,6 @@
     - [UploadedFile](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-UploadedFile-Example)
     - [Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
 - **PSR-15**: *HTTP Server Request Handlers*
-    - [RequestHandler](https://github.com/terrylinooo/psr-http#requesthandler)
-    - [Middleware](https://github.com/terrylinooo/psr-http#middleware)
+    - [RequestHandler](https://github.com/terrylinooo/psr-http/wiki/PSR-15:-RequestHandler-Example)
+    - [Middleware](https://github.com/terrylinooo/psr-http/wiki/PSR-15:-Middleware-Example)
 
