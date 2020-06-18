@@ -1,4 +1,4 @@
-## RequestFactory
+## [RequestFactory](https://github.com/terrylinooo/psr-http/wiki/PSR-17:-RequestFactory-Example)
 
 ### createRequest(`$method`, `$uri`)
 
