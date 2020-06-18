@@ -1,0 +1,1 @@
+Shieldon PSR implementation for HTTP is written by [Terr L.](https://terryl.in/)
