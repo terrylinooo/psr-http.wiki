@@ -2,7 +2,7 @@
 
 ### RequestFactory
 
-- createRequest
+- [createRequest](https://github.com/terrylinooo/psr-http/wiki/RequestFactory:-createRequest-Example)
 
 #### __construct
 
