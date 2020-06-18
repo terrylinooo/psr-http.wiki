@@ -4,8 +4,6 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### __construct
 
-`Non-PSR`
-
 - ***param*** `string` method `= "GET"` *Request HTTP method.*
 - ***param*** `string|UriInterface` uri `= ""` *Request URI object URI or URL.*
 - ***param*** `string|StreamInterface` body `= ""` *Request body.*
