@@ -2,6 +2,8 @@
 
 ### getHeaderLine(`$name`)
 
+Retrieves a comma-separated string of the values for a single header.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***return*** `array` *a string values as provided for the given header concatenated together using a comma. Return empty string if the header dosn't exist.*
 
