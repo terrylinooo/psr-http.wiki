@@ -2,6 +2,8 @@
 
 ### getQuery
 
+Retrieve the query string of the URI.
+
 - ***return*** `string`
 
 Example:
