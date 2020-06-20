@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### getQueryParams()
 
+Retrieve query string arguments.
+
 - ***return*** `array`
 
 Example:
