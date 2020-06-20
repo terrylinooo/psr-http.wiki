@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### withUri(`$uri`, `$preserveHost`)
 
+Returns an instance with the provided URI.
+
 - ***param*** `UriInterface` uri `*` *New request URI to use.*
 - ***param*** `string` preserveHost `*` *Preserve the original state of the Host header.*
 - ***return*** `static`
