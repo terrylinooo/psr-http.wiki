@@ -2,6 +2,8 @@
 
 ### getHeaders()
 
+Retrieves all message header values.
+
 - ***return*** `array` (`string[][]`) *Each key is a header name, and each value is an array of strings for that header*
 
 Example:
