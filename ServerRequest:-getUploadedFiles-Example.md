@@ -33,9 +33,11 @@ $serverRequest = new \Shieldon\Psr7\ServerRequest(
     $_FILES
 );
 
-echo $serverRequests->getUploadedFiles()->getClientFilename();
+$uploadedFileArr = $serverRequests->getUploadedFiles();
+
+echo $uploadedFileArr['avatar']->getClientFilename();
 // Outputs: my-avatar.png
 
-echo $serverRequests->getUploadedFiles()->getClientMediaType();
+echo $uploadFileArr['avatar']->getClientMediaType();
 // Outputs: image/png
 ```
