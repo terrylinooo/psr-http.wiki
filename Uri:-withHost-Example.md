@@ -2,6 +2,8 @@
 
 ### withHost(`$host`)
 
+Return an instance with the specified host.
+
 - ***param*** `string` host `*` *The hostname to use with the new instance.*
 - ***return*** `static`
 
