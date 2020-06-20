@@ -1,5 +1,11 @@
 ## PSR-7 HTTP Message Interfaces
 
+Namespace
+
+```
+Shieldon\Psr7\ServerRequest
+```
+
 ### ServerRequest
 
 - [__construct](https://github.com/terrylinooo/psr-http/wiki/ServerRequest:-__construct-Example)
