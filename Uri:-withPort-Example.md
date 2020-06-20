@@ -2,6 +2,8 @@
 
 ### withPort(`$port`)
 
+Return an instance with the specified port.
+
 - ***param*** `int|null` port `*` *The port to use with the new instance; a null value removes the port information.*
 - ***return*** `static`
 
