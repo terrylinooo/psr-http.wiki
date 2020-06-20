@@ -2,6 +2,8 @@
 
 ### getHost()
 
+Retrieve the host component of the URI.
+
 - ***return*** `string`
 
 Example:
