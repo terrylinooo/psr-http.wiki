@@ -2,6 +2,8 @@
 
 ### withoutHeader(`$name`)
 
+Return an instance without the specified header.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***return*** `static`
 
