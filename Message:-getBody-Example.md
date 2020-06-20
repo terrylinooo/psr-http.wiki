@@ -2,6 +2,8 @@
 
 ### getBody()
 
+Gets the body of the message.
+
 - ***return*** `StreamInterface`
 
 Example:
