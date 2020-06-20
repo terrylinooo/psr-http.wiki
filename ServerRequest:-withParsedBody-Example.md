@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### withParsedBody(`$data`)
 
+Return an instance with the specified body parameters.
+
 - ***param*** `null|array|object` $data `*` *The deserialized body data.*
 - ***return*** `static`
 
