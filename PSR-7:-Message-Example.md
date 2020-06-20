@@ -1,5 +1,7 @@
 ## PSR-7 HTTP Message Interfaces
 
+`use Shieldon\Psr7\Message`
+
 ### Message
 
 - [getProtocolVersion](https://github.com/terrylinooo/psr-http/wiki/Message:-getProtocolVersion-Example)
