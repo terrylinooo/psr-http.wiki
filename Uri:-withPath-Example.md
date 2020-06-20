@@ -2,6 +2,8 @@
 
 ### withPath(`$path`)
 
+Return an instance with the specified path.
+
 - ***param*** `string` path `*` *The path to use with the new instance.*
 - ***return*** `static`
 
