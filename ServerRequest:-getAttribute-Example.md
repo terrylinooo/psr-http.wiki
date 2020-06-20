@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### getAttribute(`$name`, `$default`)
 
+Retrieve a single derived request attribute.
+
 - ***param*** `string` name `*` *The attribute name.*
 - ***param*** `mixed` default `= null` *Default value to return if the attribute does not exist.*
 - ***return*** `mixed`
