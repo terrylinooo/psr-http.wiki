@@ -2,6 +2,8 @@
 
 ### withFragment(`$fragment`)
 
+Return an instance with the specified URI fragment.
+
 - ***param*** `string` fragment `*` *The fragment to use with the new instance.*
 - ***return*** `static`
 
