@@ -2,6 +2,8 @@
 
 ### getPort()
 
+Retrieve the port component of the URI.
+
 - ***return*** `int|null`
 
 Example:
