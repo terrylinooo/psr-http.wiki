@@ -2,6 +2,8 @@
 
 ### withHeader(`$name`, `$value`)
 
+Return an instance with the provided value replacing the specified header.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***param*** `string|array` value `*` *Header value(s)*
 - ***return*** `static`
