@@ -3,7 +3,7 @@
 Namespace
 
 ```php
-Shieldon\Psr15
+Shieldon\Psr15\RequestHandler
 ```
 
 ### RequestHandler
