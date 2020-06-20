@@ -1,5 +1,11 @@
 ## PSR-7 HTTP Message Interfaces
 
+Namespace
+
+```php
+Shieldon\Psr7\Uri
+```
+
 ### Uri
 
 - [__construct](https://github.com/terrylinooo/psr-http/wiki/Uri:-__construct-Example) 
