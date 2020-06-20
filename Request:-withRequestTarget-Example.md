@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### withRequestTarget(`$requestTarget`)
 
+Return an instance with the specific request-target.
+
 - ***param*** `string` requestTarget `*`
 - ***return*** `static`
 
