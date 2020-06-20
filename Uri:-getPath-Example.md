@@ -2,6 +2,8 @@
 
 ### getPath
 
+Retrieve the path component of the URI.
+
 - ***return*** `string`
 
 Example:
