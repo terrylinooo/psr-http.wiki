@@ -2,6 +2,8 @@
 
 ### withUserInfo(`$user`, `$password`)
 
+Return an instance with the specified user information.
+
 - ***param*** `string` user `*` *The user name to use for authority.*
 - ***param*** `string|null` password `= null` *The password associated with $user.*
 - ***return*** `static`
