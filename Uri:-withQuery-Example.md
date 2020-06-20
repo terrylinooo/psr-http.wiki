@@ -2,6 +2,8 @@
 
 ### withQuery(`$query`)
 
+Return an instance with the specified query string.
+
 - ***param*** `string` query `*` *The query string to use with the new instance.*
 - ***return*** `static`
 
