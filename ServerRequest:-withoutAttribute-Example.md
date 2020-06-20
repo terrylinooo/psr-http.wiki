@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### withoutAttribute(`$name`)
 
+Return an instance that removes the specified derived request attribute.
+
 - ***param*** `string` name `*` *The attribute name.*
 - ***return*** `static`
 
