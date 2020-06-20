@@ -2,6 +2,8 @@
 
 ### getAuthority()
 
+Retrieve the authority component of the URI.
+
 - ***return*** `string`
 
 Example:
