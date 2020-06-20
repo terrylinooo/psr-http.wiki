@@ -1,5 +1,11 @@
 ## PSR-7 HTTP Message Interfaces
 
+Namespace
+
+```php
+Shieldon\Psr7\Stream
+```
+
 ### Stream
 
 - [__construct](https://github.com/terrylinooo/psr-http/wiki/Stream:-__construct-Example)
