@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### getReasonPhrase()
 
+Gets the response reason phrase associated with the status code.
+
 - ***return*** `string`
 
 Example:
