@@ -2,6 +2,8 @@
 
 ### withAddedHeader(`$name`, `$value`)
 
+Return an instance with the specified header appended with the given value.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***param*** `string|array` value `*` *Header value(s)*
 - ***return*** `static`
