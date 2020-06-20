@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### getUri()
 
+Retrieves the URI instance.
+
 - ***return*** `UriInterface`
 
 Example:
