@@ -1,4 +1,4 @@
-## [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Example)
+## namespace Shieldon\Psr7\[Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Example)
 
 ### getProtocolVersion()
 
