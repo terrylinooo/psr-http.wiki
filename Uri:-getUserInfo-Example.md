@@ -2,6 +2,8 @@
 
 ### getUserInfo()
 
+Retrieve the user information component of the URI.
+
 - ***return*** `string`
 
 Example:
