@@ -2,6 +2,8 @@
 
 ### withScheme(`$scheme`)
 
+Return an instance with the specified scheme.
+
 - ***param*** `string` scheme `*` *The scheme to use with the new instance.*
 - ***return*** `static`
 
