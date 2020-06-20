@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### getStatusCode()
 
+Gets the response status code.
+
 - ***return*** `int`
 
 Example:
