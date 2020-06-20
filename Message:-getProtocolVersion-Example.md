@@ -2,6 +2,8 @@
 
 ### getProtocolVersion()
 
+Retrieves the HTTP protocol version as a string.
+
 - ***return*** `string` *HTTP protocol version.*
 
 Example:
