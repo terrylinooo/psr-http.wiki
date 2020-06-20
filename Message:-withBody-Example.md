@@ -2,6 +2,8 @@
 
 ### withBody(`$body`)
 
+Return an instance with the specified message body.
+
 - ***param*** `StreamInterface` body `*` *Body.*
 - ***return*** `static`
 
