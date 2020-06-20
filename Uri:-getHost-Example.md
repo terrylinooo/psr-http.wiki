@@ -1,4 +1,4 @@
-## [Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
+## Shieldon\Psr7\\[Uri](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Uri-Example)
 
 ### getHost()
 
