@@ -2,6 +2,8 @@
 
 ### hasHeader(`$name`)
 
+Checks if a header exists by the given case-insensitive name.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***return*** `bool`
 
