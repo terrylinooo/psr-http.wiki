@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### getCookieParams()
 
+Retrieves cookies sent by the client to the server.
+
 - ***return*** `array`
 
 Example:
