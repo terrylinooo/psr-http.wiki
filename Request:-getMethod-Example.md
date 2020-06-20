@@ -4,7 +4,7 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### getMethod()
 
-Return an instance with the provided HTTP method.
+Retrieves the HTTP method of the request.
 
 - ***return*** `string`
 
