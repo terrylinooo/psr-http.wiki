@@ -2,6 +2,8 @@
 
 ### withProtocolVersion(`$version`)
 
+Return an instance with the specified HTTP protocol version.
+
 - ***param*** `string` version `*` *HTTP protocol version.*
 - ***return*** `static`
 
