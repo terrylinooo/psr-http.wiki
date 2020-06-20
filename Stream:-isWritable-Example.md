@@ -1,4 +1,4 @@
-## [Stream](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Stream-Example)
+## Shieldon\Psr7\\[Stream](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Stream-Example)
 
 ### isWritable()
 
