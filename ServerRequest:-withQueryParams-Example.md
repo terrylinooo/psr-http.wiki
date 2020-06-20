@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### withQueryParams(`$query`)
 
+Return an instance with the specified query string arguments.
+
 - ***param*** `array` query `*` *Array of query string arguments, typically from $_GET.*
 - ***return*** `static`
 
