@@ -2,6 +2,8 @@
 
 ### __toString
 
+Return the string representation as a URI reference.
+
 - ***return*** `string`
 
 Example:
