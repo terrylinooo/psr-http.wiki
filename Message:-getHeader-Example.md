@@ -2,6 +2,8 @@
 
 ### getHeader(`$name`)
 
+Retrieves a message header value by the given case-insensitive name.
+
 - ***param*** `string` name `*` *Case-insensitive header field name.*
 - ***return*** `array` *An array of string values as provided for the given. Return empty array if the header dosn't exist.*
 
