@@ -4,6 +4,8 @@ Extends [Message](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Message-Ex
 
 ### getRequestTarget()
 
+Retrieves the message's request target.
+
 - ***return*** `string`
 
 In most cases, this will be the origin-form of the composed URI, unless it is changed by `withRequestTarget` method.
