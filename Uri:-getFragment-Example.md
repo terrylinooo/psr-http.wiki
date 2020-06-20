@@ -2,6 +2,8 @@
 
 ### getFragment
 
+Retrieve the fragment component of the URI.
+
 - ***return*** `string`
 
 Example:
