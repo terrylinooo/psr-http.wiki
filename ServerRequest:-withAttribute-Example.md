@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### withAttribute(`$name`, `$value`)
 
+Return an instance with the specified derived request attribute.
+
 - ***param*** `string` name `*` *The attribute name.*
 - ***param*** `mixed` value `*` *The value of the attribute.*
 - ***return*** `static`
