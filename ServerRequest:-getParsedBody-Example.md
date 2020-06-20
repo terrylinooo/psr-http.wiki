@@ -4,6 +4,8 @@ Extends [Request](https://github.com/terrylinooo/psr-http/wiki/PSR-7:-Request-Ex
 
 ### getParsedBody()
 
+Retrieve any parameters provided in the request body.
+
 - ***return*** `null|array|object`
 
 Example:
