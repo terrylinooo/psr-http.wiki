@@ -1,6 +1,8 @@
 ## PSR-7 HTTP Message Interfaces
 
-`use Shieldon\Psr7\Message`
+```php
+use Shieldon\Psr7\Message
+```
 
 ### Message
 
