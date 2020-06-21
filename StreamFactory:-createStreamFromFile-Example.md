@@ -2,6 +2,9 @@
 
 ### createStreamFromFile(`$filename`, `$mode`)
 
+Create a stream from an existing file.
+$mode may be any mode supported by the `fopen` function.
+
 - ***param*** `string` filename `*` *The filename or stream URI to use as basis of stream.*
 - ***param*** `string` mode `r` *The mode with which to open the underlying filename/stream.*
 - ***return*** `StreamInterface`
