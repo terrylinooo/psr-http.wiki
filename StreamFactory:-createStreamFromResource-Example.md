@@ -2,6 +2,8 @@
 
 ### createStreamFromResource(`$resource`)
 
+Create a new stream from an existing resource.
+
 - ***param*** `string` resource `*` *The PHP resource to use as the basis for the stream.*
 - ***return*** `StreamInterface`
 
