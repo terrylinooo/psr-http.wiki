@@ -1,5 +1,11 @@
 ## PSR 17 Factories
 
+Namespace
+
+```
+Shieldon\Psr17\ResponseFactory
+```
+
 ### ResponseFactory
 
 - [createResponse](https://github.com/terrylinooo/psr-http/wiki/ResponseFactory:-createResponse-Example)
