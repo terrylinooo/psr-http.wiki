@@ -1,5 +1,11 @@
 ## PSR 17 Factories
 
+Namespace
+
+```php
+Shieldon\Psr17\StreamFactory
+```
+
 ### StreamFactory
 
 - [createStream](https://github.com/terrylinooo/psr-http/wiki/StreamFactory:-createStream-Example)
