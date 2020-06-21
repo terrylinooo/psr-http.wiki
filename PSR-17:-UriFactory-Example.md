@@ -1,5 +1,11 @@
 ## PSR 17 Factories
 
+Namespace
+
+```php
+Shieldon\Psr17\UriFactory
+```
+
 ### UriFactory
 
 - [createUri](https://github.com/terrylinooo/psr-http/wiki/UriFactory:-createUri-Example)
