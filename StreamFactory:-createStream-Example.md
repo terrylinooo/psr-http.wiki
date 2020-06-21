@@ -2,6 +2,8 @@
 
 ### createStream(`$content`)
 
+Create a new stream from a string. The stream will be created with a temporary resource.
+
 - ***param*** `string` content `= ""` *String content with which to populate the stream.*
 - ***return*** `StreamInterface`
 
