@@ -1,4 +1,4 @@
-## [UriFactory](https://github.com/terrylinooo/psr-http/wiki/PSR-17:-UriFactory-Example)
+## Shieldon\Psr17\\[UriFactory](https://github.com/terrylinooo/psr-http/wiki/PSR-17:-UriFactory-Example)
 
 ### createUri(`$uri`)
 
