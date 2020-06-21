@@ -9,5 +9,5 @@ Create a new stream.
 Example:
 
 ```php
-$stream = $streamFactory::fromNew();
+$stream = streamFactory::fromNew();
 ```
