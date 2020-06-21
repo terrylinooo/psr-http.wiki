@@ -2,6 +2,8 @@
 
 ### createUri(`$uri`)
 
+ Create a new URI.
+
 - ***param*** `string` uri `= ""` *The URI to parse.*
 - ***return*** `UriInterface`
 
