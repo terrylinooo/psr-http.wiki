@@ -2,6 +2,8 @@
 
 ### ::fromGlobal()
 
+Create a new server request from superglobals.
+
  `(Non-PSR)`
 
 - ***return*** `ServerRequestInterface`
