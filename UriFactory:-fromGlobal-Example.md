@@ -2,6 +2,8 @@
 
 ### ::fromGlobal()
 
+Create a new Uri instance from superglobals.
+
  `(Non-PSR)`
 
 - ***return*** `UriInterface`
