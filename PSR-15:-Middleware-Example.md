@@ -3,7 +3,7 @@
 Namespace
 
 ```php
-Shieldon\Psr15\Middlwware
+Shieldon\Psr15\Middleware
 ```
 
 ### Middleware
