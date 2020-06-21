@@ -2,6 +2,8 @@
 
 ### createResponse(`$code`, `$reasonPhrase`)
 
+Create a new response.
+
 - ***param*** `int` code `= 200` *The HTTP status code.*
 - ***param*** `string` reasonPhrase `= ''` *The reason phrase to associate with the status code.*
 - ***return*** `ResponseInterface`
