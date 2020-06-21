@@ -1,5 +1,11 @@
 ## PSR 17 Factories
 
+Namespace
+
+```php
+Shieldon\Psr17\UploadedFileFactory
+```
+
 ### UploadedFileFactory
 
 - [createUploadedFile](https://github.com/terrylinooo/psr-http/wiki/UploadedFileFactory:-createUploadedFile-Example)
