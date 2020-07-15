@@ -15,8 +15,7 @@ Example:
 $parsedBody = $serverRequest->getParsedBody();
 ```
 
-
-### The Behavior of Handling Request Body
+## The Behavior of Handling Request Body
 
 Shieldon PSR-HTTP is ready for RESTful, the following content explains how PRS-HTTP deals with the request body.
 
